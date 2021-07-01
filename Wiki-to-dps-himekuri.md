@@ -28,7 +28,7 @@ repo = 'takkii/dps-himekuri'
 1. :echo executable('deno')
 Vim/Neovimで実行後、1を返すかどうか確かめます
 
-2. dein.tomlなどを読み込み、
-dein管理で上記dein.tomlの内容を追加後、起動時に未インストール対象のプラグインをインストールする設定を、
+2. dein管理で上記dein.tomlの内容を追加後、
+起動時に未インストール対象のプラグインをインストールする設定を、
 .vimrcなどで書いてあればdenops版日めくりは時刻を表示します。
 ```
