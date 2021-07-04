@@ -22,6 +22,14 @@ repo = 'vim-denops/denops.vim'
 repo = 'takkii/dps-himekuri'
 ```
 
+#### .vimrcなど (dein.tomlに登録したらいらない設定です)
+
+```markdown
+git clone git@github.com:takkii/dps-himekuri.git
+
+set runtimepath^=~/dps-himekuri
+```
+
 #### 注意
 
 ```markdown
