@@ -1,3 +1,3 @@
-#### denopsで時刻表示するプロジェクトです。
+#### denopsを使ってVim/Neovimなどで時刻表示プロジェクトです。
 
 ※ TypeScriptとDenoを扱うプラクティスになります。
