@@ -1,0 +1,1 @@
+Copyright © 2021 Takayuki Kamiyama. All Rights Reserved.
