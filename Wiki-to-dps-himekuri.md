@@ -28,6 +28,8 @@ repo = 'takkii/dps-himekuri'
 git clone git@github.com:takkii/dps-himekuri.git
 
 set runtimepath^=~/dps-himekuri
+or
+set runtimepath+=~/dps-himekuri
 ```
 
 #### 注意
