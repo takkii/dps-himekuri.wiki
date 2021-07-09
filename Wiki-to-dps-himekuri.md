@@ -49,7 +49,7 @@ dein管理で上記dein.tomlの内容を追加後、
 ```markdown
 :Himekuri
 
-# 時刻を表示します
+# 時刻を表示します、:messageに表示されます。
 ```
 
 #### VimScriptでも作ってみました (v1.1.3)
@@ -70,3 +70,5 @@ endif
 ```
 
 > call :Himekuri()
+
+※ :messageに表示されません。
