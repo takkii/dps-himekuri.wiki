@@ -52,9 +52,7 @@ dein管理で上記dein.tomlの内容を追加後、
 # 時刻を表示します
 ```
 
-_VimScriptでも作ってみました。_
-
-#### 環境構築
+#### VimScriptでも作ってみました (v1.1.3)
 
 ```markdown
 cd $HOME
