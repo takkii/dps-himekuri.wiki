@@ -70,3 +70,5 @@ if filereadable(expand('~/dps-himekuri/autoload/himekuri.vim'))
   source ~/dps-himekuri/autoload/himekuri.vim
 endif
 ```
+
+> call :Himekuri()
