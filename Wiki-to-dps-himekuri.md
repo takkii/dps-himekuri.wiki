@@ -69,6 +69,6 @@ if filereadable(expand('~/dps-himekuri/autoload/himekuri.vim'))
 endif
 ```
 
-> call :Himekuri()
+> call Himekuri()
 
 ※ :messageに表示されません。
