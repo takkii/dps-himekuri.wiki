@@ -51,3 +51,24 @@ dein管理で上記dein.tomlの内容を追加後、
 
 # 時刻を表示します
 ```
+
+#### VimScriptでも作ってみました。
+
+```markdown
+
+#### 環境構築
+
+```
+cd $HOME
+
+git clone git@github.com:takkii/dps-himekuri.git
+```
+
+#### init.vim or .vimrc
+
+```vim
+"himekuri.vim
+if filereadable(expand('~/dps-himekuri/autoload/himekuri.vim'))
+  source ~/dps-himekuri/autoload/himekuri.vim
+endif
+```
