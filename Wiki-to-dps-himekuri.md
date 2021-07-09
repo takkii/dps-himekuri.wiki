@@ -52,13 +52,11 @@ dein管理で上記dein.tomlの内容を追加後、
 # 時刻を表示します
 ```
 
-#### VimScriptでも作ってみました。
-
-```markdown
+_VimScriptでも作ってみました。_
 
 #### 環境構築
 
-```
+```markdown
 cd $HOME
 
 git clone git@github.com:takkii/dps-himekuri.git
