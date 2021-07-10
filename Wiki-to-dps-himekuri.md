@@ -72,3 +72,5 @@ endif
 > call Himekuri()
 
 ※ :messageに表示されません。
+
+![dps-himekuri](https://github.com/takkii/dps-himekuri/blob/main/image/himekuri_vim.gif)
