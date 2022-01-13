@@ -73,6 +73,15 @@ endif
 
 ※ :messageに表示されません。
 
+### scoop install
+
+```markdown
+# or shorter
+iwr -useb get.scoop.sh | iex
+```
+
+> scoop install deno
+
 ![dps-himekuri](https://github.com/takkii/dps-himekuri/blob/main/image/himekuri_vim.gif)
 
 ※ [denops-std](https://deno.land/x/denops_std@v1.0.0-beta.2)、importを更新するときに確認しよう。
