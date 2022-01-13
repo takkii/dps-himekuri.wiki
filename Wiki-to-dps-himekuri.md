@@ -82,6 +82,16 @@ iwr -useb get.scoop.sh | iex
 
 > scoop install deno
 
+#### 古いバージョンでメッセージあり
+
+```markdown
+error: Uncaught TypeError: hasOwn is not a function
+```
+
+> deno upgrade
+
+※ denoを最新にすると、メッセージが消えます。
+
 ![dps-himekuri](https://github.com/takkii/dps-himekuri/blob/main/image/himekuri_vim.gif)
 
 ※ [denops-std](https://deno.land/x/denops_std@v1.0.0-beta.2)、importを更新するときに確認しよう。
