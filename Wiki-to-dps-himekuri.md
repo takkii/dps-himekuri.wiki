@@ -12,8 +12,6 @@
 
 > 迅速な対応でした。ありがとうございます。
 
-DENOPS_VERSION : https://deno.land/x/denops_std@v6.4.0/mod.ts
-
 #### dein.toml (設定例)
 
 ```markdown
@@ -44,9 +42,14 @@ Vim/Neovimで実行後、1を返すかどうか確かめます
 dein管理で上記dein.tomlの内容を追加後、
 起動時に未インストール対象のプラグインをインストールする設定を、
 .vimrcなどで書いてあればdenops版日めくりは時刻を表示します。
+
+3. このプラグインは、それほど大がかりなモノではないです。
+動作確認やタイムスタンプ、デジタルクロックとして使えます。
 ```
 
-### 最新 (v1.0.4 ~ )
+### 最新
+
+> DENOPS_VERSION : https://deno.land/x/denops_std@v6.4.0/mod.ts
 
 ```markdown
 :Himekuri
